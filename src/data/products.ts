@@ -76,33 +76,33 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
     ]
   },
   {
-    id: "mds",
-    slug: "mds",
-    title: "MDS products",
-    subtitle: "Metered Dose Spray & specialized sterile formulations",
-    description: "Sterile metered dose sprays, inhalers, and targeted aerosol formulations conforming to international regulatory standards.",
-    fullDescription: "Kanish Pharmaceuticals Pvt. Ltd. supplies advanced Metered Dose Spray (MDS) formulations, inhalers, and specialized sterile aerosols. Sourced from certified state-of-the-art partner facilities, our MDS range provides uniform droplet dispersion, precise dosage delivery, and optimal bioavailability for respiratory, nasal, and topical therapeutic applications.",
+    id: "oncology",
+    slug: "oncology",
+    title: "Oncology Products",
+    subtitle: "Specialized anti-cancer and oncology formulations for global healthcare markets",
+    description: "Quality-assured oncology tablets, capsules, and sterile injectable formulations sourced from compliant partner facilities.",
+    fullDescription: "Kanish Pharmaceuticals Pvt. Ltd. supplies a comprehensive portfolio of oncology formulations including oral solid tablets, hard gelatin capsules, and sterile cytotoxic/biologic injections. Sourced from specialized regulatory-approved partner facilities, every product supports international oncology care with complete quality and batch documentation.",
     image: "/products/stock-photo-pharmacy.jpg",
     iconName: "FlaskConical",
     productTypes: [
-      "Metered Dose Nasal Sprays (Aqueous & Suspension)",
-      "Pressurized Metered Dose Inhalers (pMDI)",
-      "Sterile Topical Sprays & Aerosols",
-      "Oral Mucosal & Throat Sprays",
-      "Unit-Dose & Multi-Dose Inhalation Solutions"
+      "Oncology Tablets (Oral Targeted & Cytotoxic Therapies)",
+      "Oncology Sterile Injections (Vials, Liposomal & Lyophilized)",
+      "Oncology Hard Gelatin Capsules",
+      "Supportive Care & Anti-Emetic Formulations",
+      "Custom Export Packing Options"
     ],
     therapeuticCategories: [
-      "Respiratory & Anti-Asthmatic Formulations",
-      "Allergic Rhinitis & Decongestant Care",
-      "Pain Relief & Topical Anesthetic Sprays",
-      "Antiseptic & Wound Cleansing Aerosols",
-      "Pediatric & Adult Dosage Delivery Systems"
+      "Cytotoxic & Chemotherapy Agents",
+      "Hormone Therapy & Anti-Androgens",
+      "Targeted Tyrosine Kinase Inhibitors",
+      "Immunosuppressants & Supportive Care",
+      "Bone-Modifying & Anti-Emetic Therapies"
     ],
     technicalSupport: [
-      "Spray Pattern & Plume Geometry Analysis Data",
-      "Delivered Dose Uniformity (DDU) per Actuation",
-      "Aerodynamic Particle Size Distribution (APSD)",
       "Certificate of Analysis (COA) per Batch",
+      "Finished Product Specifications & Test Methods",
+      "Stability Study Data (Zone IVb)",
+      "Cold-Chain & Specialized Handling Guidance",
       "CTD / eCTD Registration Technical Dossier Support"
     ]
   },

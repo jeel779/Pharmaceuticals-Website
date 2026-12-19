@@ -7,11 +7,11 @@ import { ChevronRight, ArrowRight } from "lucide-react";
 export const metadata: Metadata = {
   title: "Products | KANISH PHARMACEUTICALS PVT LTD.",
   description:
-    "Explore our core pharmaceutical export portfolio: Pharmaceuticals Products, Nutraceuticals products, MDS products, and Surgical products from Kanish Pharmaceuticals Pvt. Ltd.",
+    "Explore our core pharmaceutical export portfolio: Pharmaceuticals Products, Nutraceuticals products, Oncology Products, and Surgical products from Kanish Pharmaceuticals Pvt. Ltd.",
   openGraph: {
     title: "Products | KANISH PHARMACEUTICALS PVT LTD.",
     description:
-      "Explore Pharmaceuticals Products, Nutraceuticals products, MDS products, and Surgical products from Kanish Pharmaceuticals Pvt. Ltd.",
+      "Explore Pharmaceuticals Products, Nutraceuticals products, Oncology Products, and Surgical products from Kanish Pharmaceuticals Pvt. Ltd.",
     images: [{ url: "/products/medicine-pills.jpg" }],
   },
 };
@@ -30,9 +30,9 @@ const MAIN_PRODUCTS = [
     image: "/products/nutracutical-products.jpg",
   },
   {
-    id: "mds",
-    slug: "mds",
-    title: "MDS products",
+    id: "oncology",
+    slug: "oncology",
+    title: "Oncology Products",
     image: "/products/stock-photo-pharmacy.jpg",
   },
   {

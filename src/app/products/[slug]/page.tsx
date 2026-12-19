@@ -11,7 +11,13 @@ interface Props {
 }
 
 export async function generateStaticParams() {
-  return PRODUCT_CATEGORIES.map((cat) => ({
+  return PRODUCT_CATEGORIES.filter(
+    (cat) =>
+      cat.slug !== "pharmaceuticals" &&
+      cat.slug !== "surgical-products" &&
+      cat.slug !== "nutraceuticals" &&
+      cat.slug !== "oncology"
+  ).map((cat) => ({
     slug: cat.slug,
   }));
 }
